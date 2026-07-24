@@ -2,7 +2,7 @@ package com.task.management.model;
 
 import com.task.management.enums.Role;
 import jakarta.persistence.*;
-        import lombok.AllArgsConstructor;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
